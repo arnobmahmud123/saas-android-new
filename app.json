@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Atlas Console",
+    "slug": "atlas-console-android-new",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "scheme": "atlasconsole",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#050b18"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.atlasconsole.app"
+    },
+    "android": {
+      "package": "com.atlasconsole.app",
+      "versionCode": 4,
+      "permissions": [
+        "INTERNET",
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [],
+    "extra": {
+      "appUrl": "https://atlasconsole-sigma.vercel.app",
+      "eas": {
+        "projectId": "06600feb-66ab-4f11-81c2-8d5c5d7189a7"
+      }
+    },
+    "owner": "arnobmahmud123"
+  }
+}
